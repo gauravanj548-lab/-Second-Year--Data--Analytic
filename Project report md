@@ -1,0 +1,35 @@
+SALES PERFORMANCE DASHBOARD
+Project Report
+Introduction The Sales Performance Dashboard is a data analysis and visualization project based on the Sample Superstore dataset.
+The project focuses on understanding sales, profit, customer activity, product categories and regional performance.
+Project Objectives Analyze overall sales and profit. Identify profitable product categories. Compare regional sales performance. Understand monthly sales trends. Perform data cleaning and statistical analysis. Create an interactive dashboard using Power BI.
+Problem Statement Businesses generate large amounts of sales data. Understanding this data manually is difficult.
+This project uses Python, SQL practice and Power BI to organize, analyze and visualize sales information.
+Tools and Technologies
+Python
+Pandas
+NumPy
+Matplotlib
+Oracle SQL
+Power BI
+Visual Studio Code
+Dataset Description Dataset: Sample Superstore
+Total Records: 9,994
+Total Columns: 21
+The dataset contains order details, customer information, product categories, sales, profit, quantity, discount and geographical information.
+Project Workflow
+Dataset Collection
+Data Exploration
+Data Cleaning
+Data Analysis
+Statistical Analysis
+Data Visualization
+SQL Query Practice
+Power BI Dashboard Development
+Testing and Documentation
+Key Findings Total Sales: $2,297,200.86 Total Profit: $286,397.02 Total Orders: 5,009 Total Customers: 793 Profit Margin: 12.47%
+Technology generated the highest sales among the three main product categories.
+The West region generated the highest profit among the four regions.
+Conclusion The project demonstrates how data analysis and visualization techniques can help understand business performance.
+Python was used for data cleaning, exploration, analysis and visualization. Power BI was used to create an interactive dashboard.
+Future Scope Connect the dashboard to a live database. Automate data updates. Add advanced business performance metrics. Develop predictive sales analysis.
